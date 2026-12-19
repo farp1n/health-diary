@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">HealthDiary</string>
+    <string name="main">Головна</string>
+    <string name="charts">Графіки</string>
+    <string name="settings">Налаштування</string>
+    <string name="export_to_csv">Експортувати дані в CSV</string>
+    <string name="no_records">Немає записів\nНатисніть + щоб додати</string>
+    <string name="no_data">Немає даних для графіків</string>
+    <string name="sleep">Сон</string>
+    <string name="mood">Настрій</string>
+    <string name="steps">Кроки</string>
+    <string name="weight">Вага</string>
+    <string name="sleep_hours">Сон (години)</string>
+    <string name="weight_kg">Вага (кг, необов\'язково)</string>
+    <string name="select_date">Вибрати дату</string>
+    <string name="save">Зберегти</string>
+    <string name="text_date">18 листопада 2025</string>
+    <string name="text_day_of_week">вівторок</string>
+    <string name="text_sleep">Сон: 7.5 год</string>
+    <string name="text_mood">Настрій: 4/5 😊</string>
+    <string name="Delete">Видалити</string>
+    <string name="Edit">Редагувати</string>
+    <string name="text_weight">Вага: 72.5 кг</string>
+    <string name="text_steps">Кроки: 10 234</string>
+    <string name="title_home">Головна</string>
+    <string name="title_charts">Графіки</string>
+    <string name="title_settings">Налаштування</string>
+    <string name="title_input">Ввести дані</string>
+    <string name="today">Сьогодні</string>
+</resources>
